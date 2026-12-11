@@ -1,0 +1,192 @@
+% XPINN method diagram: the four regions, one network per region, and the loss
+% Build: pdflatex xpinn_schematic.tex
+\documentclass[border=6pt,tikz]{standalone}
+\usepackage{amsmath,amssymb}
+\usepackage[T1]{fontenc}
+\usepackage{times}
+\usetikzlibrary{arrows.meta,positioning,calc,backgrounds}
+
+% Same colors as figstyle.py and the CFD schematics
+\definecolor{cHA}{HTML}{C0392B}
+\definecolor{cPV}{HTML}{4C78A8}
+\definecolor{cSB}{HTML}{54A24B}
+\definecolor{cCV}{HTML}{7D3C98}
+\definecolor{fHA}{HTML}{F5C4C2}
+\definecolor{fPV}{HTML}{BBD0E8}
+\definecolor{fSB}{HTML}{C3E0BC}
+\definecolor{fCV}{HTML}{E2C9DF}
+\definecolor{tHA}{HTML}{D79B98}
+\definecolor{tPV}{HTML}{8FA9C4}
+\definecolor{cInk}{HTML}{1B3A5C}
+\definecolor{cGrey}{HTML}{8A94A6}
+\definecolor{cPanel}{HTML}{F4F6F9}
+
+% Observation points from hepatic_xpinn_grad03.npz, picked the same way as in the XPINN
+\def\obsha{-8.0/-30.3, 1.1/-23.8, -6.4/-30.0, 2.1/-14.8, -0.6/-26.2, 2.3/-20.3, -5.7/-29.7, -2.7/-7.8, -4.4/-29.2, -9.4/-5.5, 0.6/-11.4, 0.5/-11.2, -2.4/-8.1, 2.3/-16.0, 1.7/-22.4, -2.4/-8.1, -2.9/-7.7, -7.4/-30.2, 1.3/-12.7, 0.2/-25.2}
+\def\obspv{-2.6/28.1, -0.6/26.2, -8.7/30.4, -8.2/30.4, -0.7/9.6, -9.1/30.5, -5.3/29.6, 2.0/14.4, 2.4/16.7, 2.1/14.8, -5.8/6.2, -2.0/27.6, 1.4/13.0, 0.8/11.7, 0.1/25.4, -9.5/30.5, -3.2/7.5, -3.5/28.7, -8.9/30.5, -1.4/27.0}
+\def\obscv{345.7/-31.3, 346.5/11.3, 339.8/27.5, 318.2/-4.7, 323.0/28.2, 372.3/-25.8, 345.0/-7.6, 330.4/26.7, 317.4/13.2, 362.0/14.7, 349.0/3.8, 337.3/-31.8, 361.4/-32.8, 331.5/-21.2, 382.2/-4.6, 365.8/-21.7, 369.1/-17.7, 371.2/9.3, 360.2/34.6, 352.9/-31.9, 333.4/-2.6, 350.2/-2.0, 319.0/8.0, 329.6/-24.2, 343.2/-17.4, 357.6/-19.0, 314.5/-16.6, 324.9/7.8, 357.7/18.8, 341.0/-7.2, 321.8/-20.9, 330.7/9.7, 360.1/16.5, 345.5/14.3, 325.5/22.5, 380.2/-2.7, 324.9/-10.3, 359.3/-10.8, 328.7/18.6, 365.0/-31.0, 346.8/-32.2, 340.4/-34.2, 380.3/1.8, 313.2/6.8, 343.5/-3.9, 353.1/12.6, 353.6/-29.9, 345.6/5.0, 380.6/-9.9, 360.0/35.3}
+
+\newcommand{\OHA}{\Omega_{\mathrm{HA}}}
+\newcommand{\OPV}{\Omega_{\mathrm{PV}}}
+\newcommand{\OSB}{\Omega_{\mathrm{SB}}}
+\newcommand{\OCV}{\Omega_{\mathrm{CV}}}
+
+\begin{document}
+\begin{tikzpicture}[
+  >={Stealth[length=2.2mm]},
+  every node/.style={text=cInk},
+  netbox/.style={rounded corners=2pt,draw=#1,fill=#1!8,line width=0.7pt,
+                 minimum width=25mm,minimum height=15mm},
+  lossbox/.style={rounded corners=2pt,draw=cGrey,fill=white,line width=0.7pt,
+                  inner sep=3pt,minimum height=15mm,text width=27mm,align=center,
+                  font=\footnotesize},
+  link/.style={draw=cGrey,line width=0.6pt,->},
+  panellabel/.style={font=\bfseries\small,text=cInk},
+]
+
+% (a) The four regions, in micrometers
+\begin{scope}[shift={(0,-0.55)},scale=0.0335]
+
+  % Sinusoidal bed, tapering towards the central vein
+  \fill[fSB]
+    plot[smooth] coordinates {(50,30.5) (100,25.56) (180,17.65) (250,10.73)}
+    -- (310.1,10.73) -- (312,12.08) -- (312,-12.08) -- (310.1,-10.73) -- (250,-10.73)
+    plot[smooth] coordinates {(250,-10.73) (180,-17.65) (100,-25.56) (50,-30.5)}
+    -- (62,0) -- cycle;
+  \draw[cSB,line width=0.9pt]
+    plot[smooth] coordinates {(50,30.5) (100,25.56) (180,17.65) (250,10.73)}
+    -- (310.1,10.73) -- (312,12.08);
+  \draw[cSB,line width=0.9pt]
+    (312,-12.08) -- (310.1,-10.73) -- (250,-10.73)
+    plot[smooth] coordinates {(250,-10.73) (180,-17.65) (100,-25.56) (50,-30.5)};
+  \draw[cSB,line width=0.9pt] (50,5.5) .. controls (58,3.5) .. (62,0)
+                              .. controls (58,-3.5) .. (50,-5.5);
+  \draw[cSB!80!black,line width=0.9pt,->] (150,0) -- (200,0);
+
+  % Portal vein (top) and hepatic artery (bottom): trunk plus branch
+  \fill[fPV] (-10,5.5) rectangle (50,30.5);
+  \fill[tPV] (-10,18) circle (12.5);
+  \draw[cPV,line width=0.9pt] (-10,30.5) -- (50,30.5) (-10,5.5) -- (50,5.5);
+  \draw[cPV,line width=1.1pt] (-10,18) circle (12.5);
+
+  \fill[fHA] (-10,-30.5) rectangle (50,-5.5);
+  \fill[tHA] (-10,-18) circle (12.5);
+  \draw[cHA,line width=0.9pt] (-10,-30.5) -- (50,-30.5) (-10,-5.5) -- (50,-5.5);
+  \draw[cHA,line width=1.1pt] (-10,-18) circle (12.5);
+
+  % Central vein
+  \fill[fCV] (347.5,0) circle (37.5);
+  \draw[cCV,line width=0.9pt] (347.5,0) circle (37.5);
+
+  % Interfaces between networks
+  \draw[cInk,line width=1.1pt,densely dotted] (50,5.5) -- (50,30.5);
+  \draw[cInk,line width=1.1pt,densely dotted] (50,-30.5) -- (50,-5.5);
+  \draw[cInk,line width=1.1pt,densely dotted] (312,-12.08) -- (312,12.08);
+
+  % Observations
+  \foreach \x/\y in \obsha {\fill[cInk] (\x,\y) circle (1.5);}
+  \foreach \x/\y in \obspv {\fill[cInk] (\x,\y) circle (1.5);}
+  \foreach \x/\y in \obscv {\draw[cInk,fill=white,line width=0.4pt] (\x,\y) circle (1.6);}
+
+  % Region labels
+  \node[font=\scriptsize,anchor=east,align=right] at (-27,18)
+       {$\OPV$ (2)\\[-1pt]{\color{cPV}portal vein}};
+  \node[font=\scriptsize,anchor=east,align=right] at (-27,-18)
+       {$\OHA$ (1)\\[-1pt]{\color{cHA}hepatic artery}};
+  \node[font=\scriptsize] at (190,28) {$\OSB$ (3) {\color{cSB!80!black}sinusoidal bed}};
+  \node[font=\scriptsize] at (150,-31) {permeability $k$ enters here only};
+  \node[font=\scriptsize] at (347.5,50) {$\OCV$ (4) {\color{cCV}central vein}};
+
+  % Interface labels
+  \node[font=\scriptsize,anchor=south] at (50,42)  {$\Gamma_{23}$};
+  \node[font=\scriptsize,anchor=north] at (50,-42) {$\Gamma_{13}$};
+  \node[font=\scriptsize,anchor=south] at (300,27) {$\Gamma_{34}$};
+  \draw[cGrey,line width=0.4pt] (50,42) -- (50,32) (50,-42) -- (50,-32) (302,27) -- (311,13);
+
+  % Legend
+  \fill[cInk] (402,12) circle (1.5);
+  \node[font=\scriptsize,anchor=west,align=left] at (408,12)
+       {inlet observations\\[-1pt]$u,v,p$ \;(20 + 20)};
+  \draw[cInk,fill=white,line width=0.4pt] (402,-14) circle (1.6);
+  \node[font=\scriptsize,anchor=west,align=left] at (408,-14)
+       {central vein\\[-1pt]$u,v$ only \;(50)};
+\end{scope}
+
+\node[panellabel,anchor=south west] at (-2.45,1.75) {(a) four regions, 90 observations};
+
+
+% (b) One network per region, plus the trainable permeability
+\def\nety{-4.85}
+\node[netbox=cHA] (nn1) at (0.9,\nety)  {};
+\node[netbox=cPV] (nn2) at (4.3,\nety)  {};
+\node[netbox=cSB] (nn3) at (7.7,\nety)  {};
+\node[netbox=cCV] (nn4) at (11.1,\nety) {};
+\node[rounded corners=2pt,draw=cSB,fill=white,line width=0.7pt,
+      minimum width=21mm,minimum height=15mm,align=center,font=\footnotesize]
+     (kbox) at (14.35,\nety) {$\log_{10}k$\\[1pt]{\scriptsize one trainable}\\[-2pt]{\scriptsize number}};
+
+% Small MLP glyph inside each box
+\foreach \n/\c in {nn1/cHA,nn2/cPV,nn3/cSB,nn4/cCV}{
+  \begin{scope}[shift={(\n.center)}]
+    \foreach \k in {1,2}{\foreach \j in {1,2,3}{
+      \draw[\c!40,line width=0.35pt] (-0.85,{(\k-1.5)*0.42}) -- (0,{(\j-2)*0.42});
+      \draw[\c!40,line width=0.35pt] (0,{(\j-2)*0.42}) -- (0.85,{(\k-1.5)*0.42});
+    }}
+    \foreach \lx/\ny in {-0.85/2,0/3,0.85/2}{
+      \foreach \k in {1,...,\ny}{\fill[\c!70] (\lx,{(\k-(\ny+1)/2)*0.42}) circle (0.075);}
+    }
+  \end{scope}
+}
+
+\foreach \n/\i/\r in {nn1/1/HA,nn2/2/PV,nn3/3/SB,nn4/4/CV}{
+  \node[font=\scriptsize,above=1.2mm of \n] {$\mathcal{N}_{\i}(\mathbf{x};\Theta_{\i})$ on $\Omega_{\mathrm{\r}}$};
+}
+
+\node[panellabel,anchor=south west] at (-2.45,-3.6) {(b) one network per region};
+\node[font=\scriptsize,text=cGrey,anchor=south east] at (15.9,-3.6)
+     {each maps $(x,y)\mapsto(\hat u_i,\hat v_i,\hat p_i)$};
+
+
+% (c) The loss
+\def\lossy{-9.1}
+\node[lossbox] (lpde) at (0.9,\lossy) {$\mathcal{L}_{\mathrm{pde},i}$\\[2pt]
+      {\scriptsize Navier--Stokes in the vessels, Brinkman in $\OSB$, $\nabla\!\cdot\!\mathbf{u}=0$}};
+\node[lossbox] (lint) at (4.1,\lossy) {$\mathcal{L}_{\mathrm{interface}}$\\[2pt]
+      {\scriptsize $u$, $v$ and $p$ continuous across $\Gamma_{13}$, $\Gamma_{23}$, $\Gamma_{34}$}};
+\node[lossbox] (ldat) at (7.3,\lossy) {$\mathcal{L}_{\mathrm{data}}$\\[2pt]
+      {\scriptsize fit the 90 observations}};
+\node[lossbox] (lgau) at (10.5,\lossy) {$\mathcal{L}_{\mathrm{gauge}}$\\[2pt]
+      {\scriptsize mean pressure in $\OCV$ is zero}};
+\node[lossbox] (lkpr) at (13.7,\lossy) {$\mathcal{L}_{k\text{-prior}}$\\[2pt]
+      {\scriptsize keeps $\log_{10}k$ inside a broad physiological range}};
+
+% Every network and k feed a shared bus, the bus feeds every loss
+\def\busy{-7.85}
+\foreach \n in {nn1,nn2,nn3,nn4,kbox}{\draw[cGrey,line width=0.6pt] (\n.south) -- (\n.south |- 0,\busy);}
+\draw[cGrey,line width=0.7pt] (0.9,\busy) -- (14.35,\busy);
+\foreach \n in {lpde,lint,ldat,lgau,lkpr}{\draw[link] (\n.north |- 0,\busy) -- (\n.north);}
+
+\node[rounded corners=2pt,draw=cInk,fill=white,line width=0.9pt,inner sep=5pt,font=\small]
+     (ltot) at (7.3,-11.35)
+     {$\mathcal{L}_{\mathrm{total}}=\lambda_{\mathrm{pde}}\sum_{i}\mathcal{L}_{\mathrm{pde},i}
+       +\lambda_{\mathrm{int}}\sum_{(a,b)}\mathcal{L}^{(a,b)}_{\mathrm{interface}}
+       +\lambda_{\mathrm{data}}\mathcal{L}_{\mathrm{data}}
+       +\lambda_{\mathrm{gauge}}\mathcal{L}_{\mathrm{gauge}}
+       +\lambda_{k}\mathcal{L}_{k\text{-prior}}$};
+\foreach \n in {lpde,lint,ldat,lgau,lkpr}{\draw[link] (\n.south) -- ++(0,-0.3) -| (ltot.north);}
+
+\node[anchor=north,font=\scriptsize,align=center] at (7.3,-11.95)
+  {vessels: $\rho(\mathbf{u}\cdot\nabla)\mathbf{u}=-\nabla p+\mu\nabla^{2}\mathbf{u}$
+   \qquad sinusoidal bed: $\mathbf{0}=-\nabla p+\mu\nabla^{2}\mathbf{u}-\tfrac{\mu}{k}\mathbf{u}$\\[2pt]
+   {\color{cGrey}$\lambda_{\mathrm{pde}}=1$,\quad $\lambda_{\mathrm{int}}=\lambda_{\mathrm{data}}=\lambda_{\mathrm{gauge}}=10$,\quad $\lambda_{k}=100$}};
+
+\node[panellabel,anchor=south west] at (-2.45,-7.5) {(c) training loss};
+
+\begin{scope}[on background layer]
+  \fill[cPanel,rounded corners=3pt] (-2.7,-2.55) rectangle (16.15,2.3);
+  \fill[cPanel,rounded corners=3pt] (-2.7,-6.6)  rectangle (16.15,-3.0);
+  \fill[cPanel,rounded corners=3pt] (-2.7,-13.0) rectangle (16.15,-7.05);
+\end{scope}
+
+\end{tikzpicture}
+\end{document}

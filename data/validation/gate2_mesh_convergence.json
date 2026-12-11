@@ -1,0 +1,354 @@
+{
+  "permeability_m2": 1.2117670608542031e-12,
+  "refinement_ratio": 1.5,
+  "provenance": {
+    "mesh_file": "hepatic_lobule_multisurface.msh",
+    "mesh_sha256": "bfceb7bb88c753aa1a03d4de6499922aac10202eb80bf9812ce129983d4e7de9",
+    "geometry_sha256": "506c63e19a5919265c6751f3490072bfa9b7e97017e13721fa6d9b694cc7e0bc",
+    "dataset_version": "1.0.0",
+    "git_commit": "ebff129-dirty"
+  },
+  "velocity_degree": 2,
+  "n_levels": 4,
+  "fillet_radius_um": 2.0,
+  "levels": [
+    {
+      "permeability_m2": 1.2117670608542031e-12,
+      "q_total_m2_per_s": 1.5e-08,
+      "portal_flow_fraction": 0.75,
+      "n_nodes": 30996,
+      "n_velocity_dofs": 244544,
+      "velocity_degree": 2,
+      "portal_to_central_pa": 401.17924308390644,
+      "portal_to_central_mmhg": 3.0091000966375123,
+      "artery_to_central_pa": 375.8849088233644,
+      "sinusoidal_bed_pa": 270.61210532522665,
+      "mean_speed_sinusoid_um_per_s": 416.0195163026236,
+      "rms_speed_sinusoid_um_per_s": 453.4632832675787,
+      "rms_speed_portal_branch_um_per_s": 482.69812035760305,
+      "rms_speed_artery_branch_um_per_s": 160.65508229371932,
+      "rms_speed_central_um_per_s": 200.6998938445188,
+      "peak_speed_um_per_s": 781.1835589243002,
+      "continuity_residual_per_s": 0.0039048663383594315,
+      "mesh_lc_coarse_um": 6.75,
+      "mesh_lc_fine_um": 1.7999999999999998,
+      "mesh_lc_wall_um": 0.405,
+      "mesh_lc_source_um": 0.6000000000000001
+    },
+    {
+      "permeability_m2": 1.2117670608542031e-12,
+      "q_total_m2_per_s": 1.5e-08,
+      "portal_flow_fraction": 0.75,
+      "n_nodes": 68086,
+      "n_velocity_dofs": 539562,
+      "velocity_degree": 2,
+      "portal_to_central_pa": 401.1648491872462,
+      "portal_to_central_mmhg": 3.0089921332356715,
+      "artery_to_central_pa": 375.8714353305417,
+      "sinusoidal_bed_pa": 270.60167981708844,
+      "mean_speed_sinusoid_um_per_s": 416.0207173292168,
+      "rms_speed_sinusoid_um_per_s": 453.4537820522406,
+      "rms_speed_portal_branch_um_per_s": 482.70909880931396,
+      "rms_speed_artery_branch_um_per_s": 160.65753462845856,
+      "rms_speed_central_um_per_s": 200.49732839119798,
+      "peak_speed_um_per_s": 781.0770877709077,
+      "continuity_residual_per_s": 0.003377064012002823,
+      "mesh_lc_coarse_um": 4.5,
+      "mesh_lc_fine_um": 1.2,
+      "mesh_lc_wall_um": 0.27,
+      "mesh_lc_source_um": 0.4
+    },
+    {
+      "permeability_m2": 1.2117670608542031e-12,
+      "q_total_m2_per_s": 1.5e-08,
+      "portal_flow_fraction": 0.75,
+      "n_nodes": 150397,
+      "n_velocity_dofs": 1195508,
+      "velocity_degree": 2,
+      "portal_to_central_pa": 401.1539189890922,
+      "portal_to_central_mmhg": 3.0089101497809225,
+      "artery_to_central_pa": 375.86375994001594,
+      "sinusoidal_bed_pa": 270.59446504144427,
+      "mean_speed_sinusoid_um_per_s": 416.02145625528567,
+      "rms_speed_sinusoid_um_per_s": 453.44526885849996,
+      "rms_speed_portal_branch_um_per_s": 482.71222888763253,
+      "rms_speed_artery_branch_um_per_s": 160.65995551471528,
+      "rms_speed_central_um_per_s": 200.42822585786658,
+      "peak_speed_um_per_s": 780.9943125335299,
+      "continuity_residual_per_s": 0.0026893698555228987,
+      "mesh_lc_coarse_um": 3.0,
+      "mesh_lc_fine_um": 0.7999999999999999,
+      "mesh_lc_wall_um": 0.18,
+      "mesh_lc_source_um": 0.26666666666666666
+    },
+    {
+      "permeability_m2": 1.2117670608542031e-12,
+      "q_total_m2_per_s": 1.5e-08,
+      "portal_flow_fraction": 0.75,
+      "n_nodes": 334479,
+      "n_velocity_dofs": 2664338,
+      "velocity_degree": 2,
+      "portal_to_central_pa": 401.1507274734262,
+      "portal_to_central_mmhg": 3.0088862113786634,
+      "artery_to_central_pa": 375.86209861751115,
+      "sinusoidal_bed_pa": 270.59300131699575,
+      "mean_speed_sinusoid_um_per_s": 416.02169015480814,
+      "rms_speed_sinusoid_um_per_s": 453.4430596804659,
+      "rms_speed_portal_branch_um_per_s": 482.71403588192527,
+      "rms_speed_artery_branch_um_per_s": 160.6597191148109,
+      "rms_speed_central_um_per_s": 200.3762354515927,
+      "peak_speed_um_per_s": 780.990223259262,
+      "continuity_residual_per_s": 0.0018795634845499125,
+      "mesh_lc_coarse_um": 2.0,
+      "mesh_lc_fine_um": 0.5333333333333333,
+      "mesh_lc_wall_um": 0.12,
+      "mesh_lc_source_um": 0.17777777777777778
+    }
+  ],
+  "gci_by_triplet": [
+    {
+      "levels": [
+        0,
+        1,
+        2
+      ],
+      "gci": {
+        "portal_to_central_pa": {
+          "coarse": 401.17924308390644,
+          "medium": 401.1648491872462,
+          "fine": 401.1539189890922,
+          "relative_change_medium_to_fine": 2.7246893615230037e-05,
+          "relative_change_coarse_to_medium": 3.588123156445868e-05,
+          "status": "ok",
+          "convergence_ratio": 1.316892562915956,
+          "observed_order": 0.6789112966711887,
+          "richardson_extrapolated": 401.1884107993557,
+          "gci_fine_percent": 0.010747685810496704,
+          "gci_medium_percent": 0.01415316188270432
+        },
+        "artery_to_central_pa": {
+          "coarse": 375.8849088233644,
+          "medium": 375.8714353305417,
+          "fine": 375.86375994001594,
+          "relative_change_medium_to_fine": 2.042067191314468e-05,
+          "relative_change_coarse_to_medium": 3.5846746238179074e-05,
+          "status": "ok",
+          "convergence_ratio": 1.7554146303631033,
+          "observed_order": 1.387801500988025,
+          "richardson_extrapolated": 375.87392044024625,
+          "gci_fine_percent": 0.003379050241476183,
+          "gci_medium_percent": 0.0059315131051361995
+        },
+        "sinusoidal_bed_pa": {
+          "coarse": 270.61210532522665,
+          "medium": 270.60167981708844,
+          "fine": 270.59446504144427,
+          "relative_change_medium_to_fine": 2.666268743918048e-05,
+          "relative_change_coarse_to_medium": 3.852816478199327e-05,
+          "status": "ok",
+          "convergence_ratio": 1.4450218069682135,
+          "observed_order": 0.9079065138196867,
+          "richardson_extrapolated": 270.6106772259512,
+          "gci_fine_percent": 0.007489151942020707,
+          "gci_medium_percent": 0.010821699336331302
+        },
+        "mean_speed_sinusoid_um_per_s": {
+          "coarse": 416.0195163026236,
+          "medium": 416.0207173292168,
+          "fine": 416.02145625528567,
+          "relative_change_medium_to_fine": 1.776172978053327e-06,
+          "relative_change_coarse_to_medium": 2.8869342557914863e-06,
+          "status": "ok",
+          "convergence_ratio": 1.625367738087957,
+          "observed_order": 1.1979676692966603,
+          "richardson_extrapolated": 416.02027466879844,
+          "gci_fine_percent": 0.0003550257052522253,
+          "gci_medium_percent": 0.0005770483524465818
+        },
+        "rms_speed_central_um_per_s": {
+          "coarse": 200.6998938445188,
+          "medium": 200.49732839119798,
+          "fine": 200.42822585786658,
+          "relative_change_medium_to_fine": 0.0003447744599625754,
+          "relative_change_coarse_to_medium": 0.0010106633057984492,
+          "status": "ok",
+          "convergence_ratio": 2.9313752123871204,
+          "observed_order": 2.652439500152097,
+          "richardson_extrapolated": 200.4640047851761,
+          "gci_fine_percent": 0.022314052297510635,
+          "gci_medium_percent": 0.06538831557164348
+        }
+      }
+    },
+    {
+      "levels": [
+        1,
+        2,
+        3
+      ],
+      "gci": {
+        "portal_to_central_pa": {
+          "coarse": 401.1648491872462,
+          "medium": 401.1539189890922,
+          "fine": 401.1507274734262,
+          "relative_change_medium_to_fine": 7.955901478989131e-06,
+          "relative_change_coarse_to_medium": 2.724711038883125e-05,
+          "status": "ok",
+          "convergence_ratio": 3.4247671946150393,
+          "observed_order": 3.036102176023474,
+          "richardson_extrapolated": 401.1520436887202,
+          "gci_fine_percent": 0.00041013738848092926,
+          "gci_medium_percent": 0.0014046138983847792
+        },
+        "artery_to_central_pa": {
+          "coarse": 375.8714353305417,
+          "medium": 375.86375994001594,
+          "fine": 375.86209861751115,
+          "relative_change_medium_to_fine": 4.420032003488305e-06,
+          "relative_change_coarse_to_medium": 2.042076217316807e-05,
+          "status": "ok",
+          "convergence_ratio": 4.620048487669757,
+          "observed_order": 3.77444364410495,
+          "richardson_extrapolated": 375.8625575402329,
+          "gci_fine_percent": 0.00015262337018907937,
+          "gci_medium_percent": 0.0007051242539533487
+        },
+        "sinusoidal_bed_pa": {
+          "coarse": 270.60167981708844,
+          "medium": 270.59446504144427,
+          "fine": 270.59300131699575,
+          "relative_change_medium_to_fine": 5.409321162738488e-06,
+          "relative_change_coarse_to_medium": 2.66628316662199e-05,
+          "status": "ok",
+          "convergence_ratio": 4.929053177667445,
+          "observed_order": 3.934116362912826,
+          "richardson_extrapolated": 270.5933738557175,
+          "gci_fine_percent": 0.00017209366093225772,
+          "gci_medium_percent": 0.000848254217795077
+        },
+        "mean_speed_sinusoid_um_per_s": {
+          "coarse": 416.0207173292168,
+          "medium": 416.02145625528567,
+          "fine": 416.02169015480814,
+          "relative_change_medium_to_fine": 5.62229152964116e-07,
+          "relative_change_coarse_to_medium": 1.776171979437098e-06,
+          "status": "ok",
+          "convergence_ratio": 3.159160228659401,
+          "observed_order": 2.8370042670843496,
+          "richardson_extrapolated": 416.0215818258757,
+          "gci_fine_percent": 3.254906383865255e-05,
+          "gci_medium_percent": 0.00010282776577193467
+        },
+        "rms_speed_central_um_per_s": {
+          "coarse": 200.49732839119798,
+          "medium": 200.42822585786658,
+          "fine": 200.3762354515927,
+          "relative_change_medium_to_fine": 0.00025946393371806487,
+          "relative_change_coarse_to_medium": 0.0003448639165002028,
+          "status": "ok",
+          "convergence_ratio": 1.3291400911038915,
+          "observed_order": 0.7017427132429159,
+          "richardson_extrapolated": 200.53419374254267,
+          "gci_fine_percent": 0.09853856333934351,
+          "gci_medium_percent": 0.1309375814741408
+        }
+      }
+    }
+  ],
+  "gci": {
+    "portal_to_central_pa": {
+      "coarse": 401.1648491872462,
+      "medium": 401.1539189890922,
+      "fine": 401.1507274734262,
+      "relative_change_medium_to_fine": 7.955901478989131e-06,
+      "relative_change_coarse_to_medium": 2.724711038883125e-05,
+      "status": "ok",
+      "convergence_ratio": 3.4247671946150393,
+      "observed_order": 3.036102176023474,
+      "richardson_extrapolated": 401.1520436887202,
+      "gci_fine_percent": 0.00041013738848092926,
+      "gci_medium_percent": 0.0014046138983847792
+    },
+    "artery_to_central_pa": {
+      "coarse": 375.8714353305417,
+      "medium": 375.86375994001594,
+      "fine": 375.86209861751115,
+      "relative_change_medium_to_fine": 4.420032003488305e-06,
+      "relative_change_coarse_to_medium": 2.042076217316807e-05,
+      "status": "ok",
+      "convergence_ratio": 4.620048487669757,
+      "observed_order": 3.77444364410495,
+      "richardson_extrapolated": 375.8625575402329,
+      "gci_fine_percent": 0.00015262337018907937,
+      "gci_medium_percent": 0.0007051242539533487
+    },
+    "sinusoidal_bed_pa": {
+      "coarse": 270.60167981708844,
+      "medium": 270.59446504144427,
+      "fine": 270.59300131699575,
+      "relative_change_medium_to_fine": 5.409321162738488e-06,
+      "relative_change_coarse_to_medium": 2.66628316662199e-05,
+      "status": "ok",
+      "convergence_ratio": 4.929053177667445,
+      "observed_order": 3.934116362912826,
+      "richardson_extrapolated": 270.5933738557175,
+      "gci_fine_percent": 0.00017209366093225772,
+      "gci_medium_percent": 0.000848254217795077
+    },
+    "mean_speed_sinusoid_um_per_s": {
+      "coarse": 416.0207173292168,
+      "medium": 416.02145625528567,
+      "fine": 416.02169015480814,
+      "relative_change_medium_to_fine": 5.62229152964116e-07,
+      "relative_change_coarse_to_medium": 1.776171979437098e-06,
+      "status": "ok",
+      "convergence_ratio": 3.159160228659401,
+      "observed_order": 2.8370042670843496,
+      "richardson_extrapolated": 416.0215818258757,
+      "gci_fine_percent": 3.254906383865255e-05,
+      "gci_medium_percent": 0.00010282776577193467
+    },
+    "rms_speed_central_um_per_s": {
+      "coarse": 200.49732839119798,
+      "medium": 200.42822585786658,
+      "fine": 200.3762354515927,
+      "relative_change_medium_to_fine": 0.00025946393371806487,
+      "relative_change_coarse_to_medium": 0.0003448639165002028,
+      "status": "ok",
+      "convergence_ratio": 1.3291400911038915,
+      "observed_order": 0.7017427132429159,
+      "richardson_extrapolated": 200.53419374254267,
+      "gci_fine_percent": 0.09853856333934351,
+      "gci_medium_percent": 0.1309375814741408
+    }
+  },
+  "field_convergence": {
+    "n_common_points": 4000,
+    "n_probe_points": 4000,
+    "per_level_vs_finest": [
+      {
+        "velocity_relative_l2": 0.0010920625145469842,
+        "pressure_relative_l2": 8.238746208232973e-05
+      },
+      {
+        "velocity_relative_l2": 0.0004905009022111811,
+        "pressure_relative_l2": 4.392605851913859e-05
+      },
+      {
+        "velocity_relative_l2": 0.0003290148385616697,
+        "pressure_relative_l2": 1.8794132377415517e-05
+      },
+      {
+        "velocity_relative_l2": 0.0,
+        "pressure_relative_l2": 0.0
+      }
+    ]
+  },
+  "order_drift": {
+    "portal_to_central_pa": 2.3571908793522853,
+    "artery_to_central_pa": 2.386642143116925,
+    "sinusoidal_bed_pa": 3.0262098490931395,
+    "mean_speed_sinusoid_um_per_s": 1.6390365977876893,
+    "rms_speed_central_um_per_s": 1.950696786909181
+  }
+}

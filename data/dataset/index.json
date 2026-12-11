@@ -1,0 +1,123 @@
+{
+  "provenance": {
+    "mesh_file": "hepatic_lobule_multisurface.msh",
+    "mesh_sha256": "bfceb7bb88c753aa1a03d4de6499922aac10202eb80bf9812ce129983d4e7de9",
+    "geometry_sha256": "506c63e19a5919265c6751f3490072bfa9b7e97017e13721fa6d9b694cc7e0bc",
+    "dataset_version": "1.0.0",
+    "git_commit": "fbd1b14-dirty"
+  },
+  "points": {
+    "grad03": {
+      "target_mmhg": 3.0,
+      "permeability_m2": 1.2117670608542031e-12,
+      "portal_to_central_mmhg": 3.0089921332356715,
+      "mean_speed_sinusoid_um_per_s": 416.0207173292168,
+      "k_relative_to_reference": 1.0,
+      "permeability_context": {
+        "permeability_m2": 1.2117670608542031e-12,
+        "published_healthy_range_m2": [
+          1.56e-14,
+          1.125e-12
+        ],
+        "within_published_healthy_range": false,
+        "ratio_to_published": {
+          "dual-continuum lobule model, sinusoid": 1.0771262763148473,
+          "dual-continuum lobule model, tissue": 16.486626678288477,
+          "corrosion cast + micro-CT, central-vein direction": 33.29030386962096,
+          "corrosion cast + micro-CT, circumferential": 69.2438320488116,
+          "corrosion cast + micro-CT, radial": 77.67737569578225
+        },
+        "note": "No fibrosis stage is assigned: published healthy-liver permeabilities span ~2 decades by measurement method, wider than any staging bin. Clinical state is classified from the portal-central gradient instead."
+      },
+      "clinical_state": "normal portosystemic gradient (1-5 mmHg)",
+      "brinkman_elements_per_layer": 4.077047838685833,
+      "file": "hepatic_xpinn_grad03.npz",
+      "calibration_iterations": 0,
+      "source": "frozen production calibration"
+    },
+    "grad06": {
+      "target_mmhg": 6.0,
+      "permeability_m2": 5.900763085582883e-13,
+      "portal_to_central_mmhg": 6.006677767472942,
+      "mean_speed_sinusoid_um_per_s": 415.98293571093467,
+      "k_relative_to_reference": 0.4869552306054017,
+      "permeability_context": {
+        "permeability_m2": 5.900763085582883e-13,
+        "published_healthy_range_m2": [
+          1.56e-14,
+          1.125e-12
+        ],
+        "within_published_healthy_range": true,
+        "ratio_to_published": {
+          "dual-continuum lobule model, sinusoid": 0.5245122742740341,
+          "dual-continuum lobule model, tissue": 8.028249096031134,
+          "corrosion cast + micro-CT, central-vein direction": 16.210887597755175,
+          "corrosion cast + micro-CT, circumferential": 33.718646203330756,
+          "corrosion cast + micro-CT, radial": 37.82540439476207
+        },
+        "note": "No fibrosis stage is assigned: published healthy-liver permeabilities span ~2 decades by measurement method, wider than any staging bin. Clinical state is classified from the portal-central gradient instead."
+      },
+      "clinical_state": "elevated, below the CSPH threshold",
+      "brinkman_elements_per_layer": 2.8450527623013078,
+      "file": "hepatic_xpinn_grad06.npz",
+      "calibration_iterations": 3,
+      "source": "calibrated to target"
+    },
+    "grad10": {
+      "target_mmhg": 10.0,
+      "permeability_m2": 3.491466371448172e-13,
+      "portal_to_central_mmhg": 10.005054653440583,
+      "mean_speed_sinusoid_um_per_s": 415.9606002152624,
+      "k_relative_to_reference": 0.28813016001499125,
+      "permeability_context": {
+        "permeability_m2": 3.491466371448172e-13,
+        "published_healthy_range_m2": [
+          1.56e-14,
+          1.125e-12
+        ],
+        "within_published_healthy_range": true,
+        "ratio_to_published": {
+          "dual-continuum lobule model, sinusoid": 0.31035256635094866,
+          "dual-continuum lobule model, tissue": 4.750294382922683,
+          "corrosion cast + micro-CT, central-vein direction": 9.591940580901571,
+          "corrosion cast + micro-CT, circumferential": 19.951236408275268,
+          "corrosion cast + micro-CT, radial": 22.381194688770332
+        },
+        "note": "No fibrosis stage is assigned: published healthy-liver permeabilities span ~2 decades by measurement method, wider than any staging bin. Clinical state is classified from the portal-central gradient instead."
+      },
+      "clinical_state": "clinically significant portal hypertension (>=10 mmHg)",
+      "brinkman_elements_per_layer": 2.188467832990277,
+      "file": "hepatic_xpinn_grad10.npz",
+      "calibration_iterations": 3,
+      "source": "calibrated to target"
+    },
+    "grad12": {
+      "target_mmhg": 12.0,
+      "permeability_m2": 2.897641971903936e-13,
+      "portal_to_central_mmhg": 12.004428064887886,
+      "mean_speed_sinusoid_um_per_s": 415.9537185771203,
+      "k_relative_to_reference": 0.23912532907614437,
+      "permeability_context": {
+        "permeability_m2": 2.897641971903936e-13,
+        "published_healthy_range_m2": [
+          1.56e-14,
+          1.125e-12
+        ],
+        "within_published_healthy_range": true,
+        "ratio_to_published": {
+          "dual-continuum lobule model, sinusoid": 0.25756817528034986,
+          "dual-continuum lobule model, tissue": 3.942370029801273,
+          "corrosion cast + micro-CT, central-vein direction": 7.960554867867955,
+          "corrosion cast + micro-CT, circumferential": 16.557954125165345,
+          "corrosion cast + micro-CT, radial": 18.574628025025227
+        },
+        "note": "No fibrosis stage is assigned: published healthy-liver permeabilities span ~2 decades by measurement method, wider than any staging bin. Clinical state is classified from the portal-central gradient instead."
+      },
+      "clinical_state": "variceal bleeding risk (>=12 mmHg)",
+      "brinkman_elements_per_layer": 1.9936944399176328,
+      "file": "hepatic_xpinn_grad12.npz",
+      "calibration_iterations": 3,
+      "source": "calibrated to target"
+    }
+  }
+}

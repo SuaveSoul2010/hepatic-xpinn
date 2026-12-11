@@ -1,0 +1,97 @@
+{
+  "dataset": "hepatic_xpinn_grad03.npz",
+  "K_gt_m2": 1.2117670608542031e-12,
+  "arms": [
+    {
+      "arm": "D_artery_p_only",
+      "masks": {
+        "artery": [
+          true,
+          true,
+          true
+        ],
+        "portal": [
+          true,
+          true,
+          false
+        ]
+      },
+      "adam_epochs": 50000,
+      "lbfgs_iters": 0,
+      "seed": 1,
+      "log10_K_final": -7.642049312591553,
+      "log10_K_gt": -7.916580856991894,
+      "log10_K_abs_err": 0.27453154440034133,
+      "K_cm2": 2.280083161979684e-08,
+      "K_m2": 2.280083161979684e-12,
+      "K_gt_m2": 1.2117670608542031e-12,
+      "K_ratio_to_gt": 1.8816183700953215,
+      "on_upper_fence": false,
+      "prior_bounds": [
+        -14.0,
+        -6.0
+      ],
+      "hvpg_xpinn_mmhg": 1.9543329636235631,
+      "hvpg_cfd_mmhg": 2.02082008252781,
+      "hvpg_abs_err_mmhg": 0.06648711890424686,
+      "wall_time_s": 1843.3008000850677,
+      "trajectory": [
+        {
+          "phase": "adam",
+          "epoch": 1,
+          "log10_K_cm2": -0.019999997690320025
+        },
+        {
+          "phase": "adam",
+          "epoch": 5000,
+          "log10_K_cm2": -6.0621538162231445
+        },
+        {
+          "phase": "adam",
+          "epoch": 10000,
+          "log10_K_cm2": -7.307952404022217
+        },
+        {
+          "phase": "adam",
+          "epoch": 15000,
+          "log10_K_cm2": -7.409233093261719
+        },
+        {
+          "phase": "adam",
+          "epoch": 20000,
+          "log10_K_cm2": -7.466692924499512
+        },
+        {
+          "phase": "adam",
+          "epoch": 25000,
+          "log10_K_cm2": -7.514830112457275
+        },
+        {
+          "phase": "adam",
+          "epoch": 30000,
+          "log10_K_cm2": -7.557506561279297
+        },
+        {
+          "phase": "adam",
+          "epoch": 35000,
+          "log10_K_cm2": -7.592249393463135
+        },
+        {
+          "phase": "adam",
+          "epoch": 40000,
+          "log10_K_cm2": -7.622416019439697
+        },
+        {
+          "phase": "adam",
+          "epoch": 45000,
+          "log10_K_cm2": -7.634793758392334
+        },
+        {
+          "phase": "adam",
+          "epoch": 50000,
+          "log10_K_cm2": -7.642049312591553
+        }
+      ]
+    }
+  ]
+}

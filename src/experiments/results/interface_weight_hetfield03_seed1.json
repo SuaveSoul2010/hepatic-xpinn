@@ -1,0 +1,17 @@
+{
+  "arms": [
+    {
+      "arm": "lambda10",
+      "point": "hetfield03",
+      "seed": 1,
+      "epochs": 50000,
+      "K_ratio_to_gt": 1.0901966745689011,
+      "K_m2": 1.3210644200953836e-12,
+      "hvpg_mmhg": 2.043462355601362,
+      "hvpg_reference_mmhg": 2.2646760022110395,
+      "hvpg_abs_err_mmhg": 0.22121364660967746,
+      "hvpg_rel_err": 0.09768004182218694,
+      "wall_time_s": 4421.4906368255615
+    }
+  ]
+}

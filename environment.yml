@@ -1,0 +1,21 @@
+name: fenicsx-env
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  # FE stack (must come from conda-forge, pip installs are unreliable)
+  - fenics-dolfinx=0.11.*
+  - fenics-basix=0.11.*
+  - fenics-ufl
+  - petsc
+  - petsc4py
+  - mpi4py
+  # Meshing (gmsh builds the geometry, meshio reads tags back for sampling)
+  - gmsh
+  - python-gmsh
+  - meshio
+  - numpy
+  - matplotlib
+  # Used by the XPINN side and the legacy pipeline
+  - scipy
+  - h5py

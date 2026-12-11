@@ -1,0 +1,397 @@
+{
+  "permeability_m2": 1.2117670608542031e-12,
+  "gate3": [
+    {
+      "check": "conservation",
+      "status": "PASS",
+      "message": "net source is zero (+0.000e+00 m^2/s)",
+      "value": 0.0
+    },
+    {
+      "check": "conservation",
+      "status": "PASS",
+      "message": "portal flow recovered to 1.21e-07 relative (tolerance 1e-04)",
+      "value": 1.2107036711868477e-07
+    },
+    {
+      "check": "conservation",
+      "status": "PASS",
+      "message": "artery flow recovered to 1.21e-07 relative (tolerance 1e-04)",
+      "value": 1.207253880252063e-07
+    },
+    {
+      "check": "conservation",
+      "status": "PASS",
+      "message": "central flow recovered to 4.52e-09 relative (tolerance 1e-04)",
+      "value": 4.52231883155806e-09
+    },
+    {
+      "check": "boundary",
+      "status": "PASS",
+      "message": "no-slip holds on the wall: RMS speed 0.00e+00 of peak",
+      "value": 0.0
+    },
+    {
+      "check": "boundary",
+      "status": "PASS",
+      "message": "no flux through the closed boundary (+0.000e+00 m^2/s)",
+      "value": 0.0
+    },
+    {
+      "check": "boundary",
+      "status": "PASS",
+      "message": "every wall collocation point lies in a cell (0 unlocated)",
+      "value": 0
+    },
+    {
+      "check": "boundary",
+      "status": "PASS",
+      "message": "no-slip holds at the wall collocation points: worst 5.601e-12 um/s = 7.17e-15 of peak",
+      "value": 7.171474801265567e-15
+    },
+    {
+      "check": "interface",
+      "status": "PASS",
+      "message": "portal|sinusoid: velocity jump 7.63e-17 of peak",
+      "value": 7.630453679143919e-17
+    },
+    {
+      "check": "interface",
+      "status": "PASS",
+      "message": "portal|sinusoid: pressure jump 4.212e-14 Pa",
+      "value": 4.212282563629327e-14
+    },
+    {
+      "check": "interface",
+      "status": "PASS",
+      "message": "artery|sinusoid: velocity jump 2.74e-17 of peak",
+      "value": 2.744103891696326e-17
+    },
+    {
+      "check": "interface",
+      "status": "PASS",
+      "message": "artery|sinusoid: pressure jump 4.846e-14 Pa",
+      "value": 4.846150017992231e-14
+    },
+    {
+      "check": "interface",
+      "status": "PASS",
+      "message": "sinusoid|central: velocity jump 1.15e-16 of peak",
+      "value": 1.1491232958847328e-16
+    },
+    {
+      "check": "interface",
+      "status": "PASS",
+      "message": "sinusoid|central: pressure jump 4.888e-17 Pa",
+      "value": 4.887856656713652e-17
+    },
+    {
+      "check": "traction",
+      "status": "PASS",
+      "message": "portal|sinusoid: normal traction jump 1.422e+00 Pa = 3.54e-03 of the stress scale",
+      "value": 0.003543703874937945
+    },
+    {
+      "check": "traction",
+      "status": "PASS",
+      "message": "artery|sinusoid: normal traction jump 3.390e-01 Pa = 8.45e-04 of the stress scale",
+      "value": 0.000845102108354279
+    },
+    {
+      "check": "traction",
+      "status": "PASS",
+      "message": "sinusoid|central: normal traction jump 5.384e+00 Pa = 1.34e-02 of the stress scale",
+      "value": 0.013421416377915578
+    },
+    {
+      "check": "traction",
+      "status": "PASS",
+      "message": "portal trunk: normal traction jump 4.237e-01 Pa = 1.06e-03 of the stress scale",
+      "value": 0.0010561015969193155
+    },
+    {
+      "check": "traction",
+      "status": "PASS",
+      "message": "artery trunk: normal traction jump 1.409e-01 Pa = 3.51e-04 of the stress scale",
+      "value": 0.000351282210440889
+    },
+    {
+      "check": "direction",
+      "status": "PASS",
+      "message": "pressure falls portal/artery -> sinusoid -> central vein: portal=401.2Pa > artery=375.9Pa > sinusoid=270.6Pa > central=0.0Pa",
+      "value": null
+    },
+    {
+      "check": "direction",
+      "status": "PASS",
+      "message": "flow enters at the trunks and leaves at the vein",
+      "value": null
+    },
+    {
+      "check": "direction",
+      "status": "PASS",
+      "message": "portal trunk is a source",
+      "value": null
+    },
+    {
+      "check": "direction",
+      "status": "PASS",
+      "message": "artery trunk is a source",
+      "value": null
+    },
+    {
+      "check": "direction",
+      "status": "PASS",
+      "message": "central vein is a sink",
+      "value": null
+    },
+    {
+      "check": "residual_floor",
+      "status": "INFO",
+      "message": "strong-form momentum residual floor at velocity degree 2: p95 is 1.53e+00 of the dominant term against the target PDE, 4.92e+01 against the stabilised PDE the solver solves",
+      "value": 1.5250911857589207
+    }
+  ],
+  "velocity_degree": 2,
+  "diagnostics": {
+    "permeability_m2": 1.2117670608542031e-12,
+    "q_total_m2_per_s": 1.5e-08,
+    "portal_flow_fraction": 0.75,
+    "n_nodes": 68086,
+    "n_velocity_dofs": 539562,
+    "velocity_degree": 2,
+    "portal_to_central_pa": 401.1648491872462,
+    "portal_to_central_mmhg": 3.0089921332356715,
+    "artery_to_central_pa": 375.8714353305417,
+    "sinusoidal_bed_pa": 270.60167981708844,
+    "mean_speed_sinusoid_um_per_s": 416.0207173292168,
+    "rms_speed_sinusoid_um_per_s": 453.4537820522406,
+    "rms_speed_portal_branch_um_per_s": 482.70909880931396,
+    "rms_speed_artery_branch_um_per_s": 160.65753462845856,
+    "rms_speed_central_um_per_s": 200.49732839119798,
+    "peak_speed_um_per_s": 781.0770877709077,
+    "continuity_residual_per_s": 0.003377064012002823,
+    "source_terms_per_s": {
+      "5": 22.933137568186112,
+      "6": 7.644379189394665,
+      "4": -3.425294568781641
+    },
+    "prescribed_flow": {
+      "portal": 1.1249999999999998e-08,
+      "artery": 3.7500000000000005e-09,
+      "central": -1.5e-08
+    },
+    "recovered_flow": {
+      "portal": 1.1249998637958368e-08,
+      "artery": 3.749999547279795e-09,
+      "central": -1.4999999932165216e-08
+    },
+    "areas_m2": {
+      "1": 1.2546034447021206e-09,
+      "2": 1.2546034447021198e-09,
+      "3": 9.500126492848845e-09,
+      "4": 4.379185409836275e-09,
+      "5": 4.905565131047096e-10,
+      "6": 4.90556513104755e-10
+    }
+  },
+  "residual_floor_p2p1": {
+    "domains/portal": {
+      "n_points": 2000,
+      "momentum_residual_median": 1924.6563218918823,
+      "momentum_residual_p95": 37048.102204610084,
+      "momentum_relative_median": 0.06537281663215633,
+      "momentum_relative_p95": 1.054956576267869,
+      "momentum_stabilised_residual_median": 31663.761886466673,
+      "momentum_stabilised_relative_median": 1.0582014010176974,
+      "momentum_stabilised_relative_p95": 18.17591643193071,
+      "dominant_term_median": {
+        "convection": 0.817375901879545,
+        "viscous": 30175.030351954658,
+        "pressure": 30218.630395772194,
+        "drag": 0.0,
+        "grad_div": 31134.71420701957
+      },
+      "continuity_residual_median": 4.320055511756852e-05,
+      "continuity_residual_p95": 0.0006661381423832081
+    },
+    "domains/artery": {
+      "n_points": 2000,
+      "momentum_residual_median": 606.2182854033574,
+      "momentum_residual_p95": 13201.718126591422,
+      "momentum_relative_median": 0.06504386814903876,
+      "momentum_relative_p95": 1.0158057333505355,
+      "momentum_stabilised_residual_median": 9890.745085849543,
+      "momentum_stabilised_relative_median": 1.1021283895778593,
+      "momentum_stabilised_relative_p95": 17.279121618470608,
+      "dominant_term_median": {
+        "convection": 0.07553143644684898,
+        "viscous": 10041.63811218481,
+        "pressure": 10087.947573413667,
+        "drag": 0.0,
+        "grad_div": 9876.640087983353
+      },
+      "continuity_residual_median": 1.3361829795440737e-05,
+      "continuity_residual_p95": 0.00020468766564796576
+    },
+    "domains/sinusoid": {
+      "n_points": 6000,
+      "momentum_residual_median": 7317.310802491242,
+      "momentum_residual_p95": 267698.73593923385,
+      "momentum_relative_median": 0.006585670805407837,
+      "momentum_relative_p95": 0.16234119344133202,
+      "momentum_stabilised_residual_median": 21989.18744406769,
+      "momentum_stabilised_relative_median": 0.02078350405056931,
+      "momentum_stabilised_relative_p95": 11.721255911788372,
+      "dominant_term_median": {
+        "convection": 0.8681984120034502,
+        "viscous": 1624.515654360397,
+        "pressure": 1150278.003931139,
+        "drag": 1089183.9992851354,
+        "grad_div": 21179.31741457183
+      },
+      "continuity_residual_median": 3.2533906031026255e-05,
+      "continuity_residual_p95": 0.010208402193212672
+    },
+    "domains/central": {
+      "n_points": 2000,
+      "momentum_residual_median": 1062.9208088046962,
+      "momentum_residual_p95": 6639.929939821128,
+      "momentum_relative_median": 0.7629893968279293,
+      "momentum_relative_p95": 1.5250911857589207,
+      "momentum_stabilised_residual_median": 23056.380358358176,
+      "momentum_stabilised_relative_median": 15.014933021757258,
+      "momentum_stabilised_relative_p95": 49.180695472012815,
+      "dominant_term_median": {
+        "convection": 0.44483470093897715,
+        "viscous": 1072.011704786049,
+        "pressure": 1010.2182735746111,
+        "drag": 0.0,
+        "grad_div": 22902.993812005665
+      },
+      "continuity_residual_median": 0.00011540181790904025,
+      "continuity_residual_p95": 0.00042466298148198674
+    },
+    "interfaces/portal_sinusoid": {
+      "n_points": 500,
+      "momentum_residual_median": 49168.92931981718,
+      "momentum_residual_p95": 730346.9790924048,
+      "momentum_relative_median": 0.05998106972033204,
+      "momentum_relative_p95": 0.9128149234326418,
+      "momentum_stabilised_residual_median": 221424.87446243933,
+      "momentum_stabilised_relative_median": 0.8974979313146073,
+      "momentum_stabilised_relative_p95": 14.10697137756617,
+      "dominant_term_median": {
+        "convection": 9.573642535027226,
+        "viscous": 87511.03524036912,
+        "pressure": 1250033.3126812736,
+        "drag": 1218947.5189876445,
+        "grad_div": 208963.79815875384
+      },
+      "continuity_residual_median": 0.00039730444090839564,
+      "continuity_residual_p95": 0.010521396551147305
+    },
+    "interfaces/artery_sinusoid": {
+      "n_points": 500,
+      "momentum_residual_median": 13196.185668990684,
+      "momentum_residual_p95": 186377.19960336416,
+      "momentum_relative_median": 0.062474854342849315,
+      "momentum_relative_p95": 0.7311760087570109,
+      "momentum_stabilised_residual_median": 74186.33067235036,
+      "momentum_stabilised_relative_median": 2.167759215792028,
+      "momentum_stabilised_relative_p95": 9.547939904942876,
+      "dominant_term_median": {
+        "convection": 1.2667315677515867,
+        "viscous": 20534.452596273368,
+        "pressure": 445583.97481110063,
+        "drag": 404359.32789281907,
+        "grad_div": 75433.89541481149
+      },
+      "continuity_residual_median": 0.00011763049574133069,
+      "continuity_residual_p95": 0.002366389702424439
+    },
+    "interfaces/sinusoid_central": {
+      "n_points": 500,
+      "momentum_residual_median": 42757.26275423891,
+      "momentum_residual_p95": 1029679.5609867201,
+      "momentum_relative_median": 0.4035087475745086,
+      "momentum_relative_p95": 1.170437207696063,
+      "momentum_stabilised_residual_median": 751983.4870027081,
+      "momentum_stabilised_relative_median": 7.074022619042344,
+      "momentum_stabilised_relative_p95": 29.978331233537293,
+      "dominant_term_median": {
+        "convection": 16.889579980419278,
+        "viscous": 72373.24775859083,
+        "pressure": 468404.09451622394,
+        "drag": 0.0,
+        "grad_div": 744758.8529671287
+      },
+      "continuity_residual_median": 0.000514810213221659,
+      "continuity_residual_p95": 0.01300183110396339
+    },
+    "interfaces/portal_trunk": {
+      "n_points": 300,
+      "momentum_residual_median": 149364.85023173084,
+      "momentum_residual_p95": 614949.4228065312,
+      "momentum_relative_median": 0.8807647964046794,
+      "momentum_relative_p95": 1.0490559523327525,
+      "momentum_stabilised_residual_median": 160524.38008148858,
+      "momentum_stabilised_relative_median": 0.8637506425871573,
+      "momentum_stabilised_relative_p95": 21.112015166332053,
+      "dominant_term_median": {
+        "convection": 1.5711184333311634,
+        "viscous": 33133.09190575863,
+        "pressure": 169791.09870676516,
+        "drag": 0.0,
+        "grad_div": 245930.77635224862
+      },
+      "continuity_residual_median": 0.0004755006998444464,
+      "continuity_residual_p95": 0.0011655799896179903
+    },
+    "interfaces/artery_trunk": {
+      "n_points": 300,
+      "momentum_residual_median": 49873.580578969995,
+      "momentum_residual_p95": 146605.44337259533,
+      "momentum_relative_median": 0.8802721215274465,
+      "momentum_relative_p95": 1.1033593695975725,
+      "momentum_stabilised_residual_median": 63096.64594759772,
+      "momentum_stabilised_relative_median": 1.1138064370929475,
+      "momentum_stabilised_relative_p95": 11.280514062073339,
+      "dominant_term_median": {
+        "convection": 0.2016494488527138,
+        "viscous": 11295.976735532795,
+        "pressure": 57509.66112416495,
+        "drag": 0.0,
+        "grad_div": 90500.86901288561
+      },
+      "continuity_residual_median": 0.00016021132119855766,
+      "continuity_residual_p95": 0.0003259734676504192
+    },
+    "boundaries/wall": {
+      "n_points": 1200,
+      "momentum_residual_median": 76531.3679696657,
+      "momentum_residual_p95": 894942.3727623447,
+      "momentum_relative_median": 0.301495655531679,
+      "momentum_relative_p95": 1.3501755571909737,
+      "momentum_stabilised_residual_median": 3211797.1657759417,
+      "momentum_stabilised_relative_median": 8.543709114660837,
+      "momentum_stabilised_relative_p95": 28.191377574545356,
+      "dominant_term_median": {
+        "convection": 6.571813263537552e-18,
+        "viscous": 381982.2448951392,
+        "pressure": 459124.3517935161,
+        "drag": 6.299485232095138e-12,
+        "grad_div": 3254186.221703181
+      },
+      "continuity_residual_median": 0.0011430918583308985,
+      "continuity_residual_p95": 0.021944038415764987
+    }
+  },
+  "provenance": {
+    "mesh_file": "hepatic_lobule_multisurface.msh",
+    "mesh_sha256": "bfceb7bb88c753aa1a03d4de6499922aac10202eb80bf9812ce129983d4e7de9",
+    "geometry_sha256": "506c63e19a5919265c6751f3490072bfa9b7e97017e13721fa6d9b694cc7e0bc",
+    "dataset_version": "1.0.0",
+    "git_commit": "3963db6-dirty"
+  }
+}

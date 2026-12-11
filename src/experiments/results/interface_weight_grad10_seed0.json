@@ -1,0 +1,30 @@
+{
+  "arms": [
+    {
+      "arm": "iface_p10",
+      "point": "grad10",
+      "seed": 0,
+      "epochs": 50000,
+      "K_ratio_to_gt": 1.3090226502526694,
+      "K_m2": 4.570408562821158e-13,
+      "hvpg_mmhg": 6.31763209239536,
+      "hvpg_reference_mmhg": 6.708755648460828,
+      "hvpg_abs_err_mmhg": 0.3911235560654678,
+      "hvpg_rel_err": 0.058300462345085145,
+      "wall_time_s": 2024.600697517395
+    },
+    {
+      "arm": "lambda10",
+      "point": "grad10",
+      "seed": 0,
+      "epochs": 50000,
+      "K_ratio_to_gt": 1.1190858338204652,
+      "K_m2": 3.907250555548192e-13,
+      "hvpg_mmhg": 6.290091230907169,
+      "hvpg_reference_mmhg": 6.708755648460828,
+      "hvpg_abs_err_mmhg": 0.4186644175536589,
+      "hvpg_rel_err": 0.06240567394188995,
+      "wall_time_s": 1992.263364315033
+    }
+  ]
+}

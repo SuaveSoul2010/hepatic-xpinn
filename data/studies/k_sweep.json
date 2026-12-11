@@ -1,0 +1,138 @@
+{
+  "provenance": {
+    "mesh_file": "hepatic_lobule_multisurface.msh",
+    "mesh_sha256": "bfceb7bb88c753aa1a03d4de6499922aac10202eb80bf9812ce129983d4e7de9",
+    "geometry_sha256": "506c63e19a5919265c6751f3490072bfa9b7e97017e13721fa6d9b694cc7e0bc",
+    "dataset_version": "1.0.0",
+    "git_commit": "3963db6-dirty"
+  },
+  "healthy_permeability_m2": 1.2117670608542031e-12,
+  "rows": [
+    {
+      "factor": 1.5,
+      "permeability_m2": 1.8176505912813047e-12,
+      "portal_to_central_mmhg": 2.050474125821494,
+      "portal_to_central_pa": 273.3733114027732,
+      "sinusoidal_bed_pa": 184.51348704869773,
+      "mean_speed_sinusoid_um_per_s": 416.0451056619821,
+      "peak_speed_um_per_s": 800.8317737851345,
+      "continuity_residual_per_s": 0.002494832547205408
+    },
+    {
+      "factor": 1.149115997325538,
+      "permeability_m2": 1.3924609146597135e-12,
+      "portal_to_central_mmhg": 2.63676835718733,
+      "portal_to_central_pa": 351.5392309169292,
+      "sinusoidal_bed_pa": 237.17541322163538,
+      "mean_speed_sinusoid_um_per_s": 416.0288699233254,
+      "peak_speed_um_per_s": 787.450129167284,
+      "continuity_residual_per_s": 0.0030425199405354495
+    },
+    {
+      "factor": 0.8803117168729772,
+      "permeability_m2": 1.066732741790685e-12,
+      "portal_to_central_mmhg": 3.398006047190884,
+      "portal_to_central_pa": 453.02896222358305,
+      "sinusoidal_bed_pa": 305.53078505651456,
+      "mean_speed_sinusoid_um_per_s": 416.0134606700308,
+      "peak_speed_um_per_s": 775.5666240098553,
+      "continuity_residual_per_s": 0.0037159964313693236
+    },
+    {
+      "factor": 0.6743868509945652,
+      "permeability_m2": 8.171997723084056e-13,
+      "portal_to_central_mmhg": 4.38697743297049,
+      "portal_to_central_pa": 584.8806053184916,
+      "sinusoidal_bed_pa": 394.3115514965061,
+      "mean_speed_sinusoid_um_per_s": 415.99904600036,
+      "peak_speed_um_per_s": 765.0500706707061,
+      "continuity_residual_per_s": 0.004532245926838812
+    },
+    {
+      "factor": 0.5166324792425658,
+      "permeability_m2": 6.260382209135841e-13,
+      "portal_to_central_mmhg": 5.672512161732355,
+      "portal_to_central_pa": 756.2706664264811,
+      "sinusoidal_bed_pa": 509.6869302905911,
+      "mean_speed_sinusoid_um_per_s": 415.98573505497984,
+      "peak_speed_um_per_s": 755.8078321306781,
+      "continuity_residual_per_s": 0.005509189666082019
+    },
+    {
+      "factor": 0.39578043109039085,
+      "permeability_m2": 4.795936897260124e-13,
+      "portal_to_central_mmhg": 7.344364112268925,
+      "portal_to_central_pa": 979.1653121759176,
+      "sinusoidal_bed_pa": 659.7010205461137,
+      "mean_speed_sinusoid_um_per_s": 415.9735779757235,
+      "peak_speed_um_per_s": 748.9786481602459,
+      "continuity_residual_per_s": 0.006665257270437139
+    },
+    {
+      "factor": 0.3031984165295773,
+      "permeability_m2": 3.6740585405369434e-13,
+      "portal_to_central_mmhg": 9.51958607376982,
+      "portal_to_central_pa": 1269.17025452714,
+      "sinusoidal_bed_pa": 854.8438780071795,
+      "mean_speed_sinusoid_um_per_s": 415.9625757665537,
+      "peak_speed_um_per_s": 744.8343869147122,
+      "continuity_residual_per_s": 0.008018686862928793
+    },
+    {
+      "factor": 0.23227343386527274,
+      "permeability_m2": 2.8146129626943466e-13,
+      "portal_to_central_mmhg": 12.350848874299963,
+      "portal_to_central_pa": 1646.6398736194196,
+      "sinusoidal_bed_pa": 1108.7967704292084,
+      "mean_speed_sinusoid_um_per_s": 415.9526930953323,
+      "peak_speed_um_per_s": 741.9700000556318,
+      "continuity_residual_per_s": 0.009586583772480431
+    },
+    {
+      "factor": 0.17793941240554684,
+      "permeability_m2": 2.1562111878079343e-13,
+      "portal_to_central_mmhg": 16.037298379709927,
+      "portal_to_central_pa": 2138.124694579687,
+      "sinusoidal_bed_pa": 1439.4047638147033,
+      "mean_speed_sinusoid_um_per_s": 415.9438703933812,
+      "peak_speed_um_per_s": 740.0235559747678,
+      "continuity_residual_per_s": 0.011383836851687307
+    },
+    {
+      "factor": 0.1363153502332801,
+      "permeability_m2": 1.6518245130149312e-13,
+      "portal_to_central_mmhg": 20.83872508075246,
+      "portal_to_central_pa": 2778.2605052160798,
+      "sinusoidal_bed_pa": 1869.9460282463683,
+      "mean_speed_sinusoid_um_per_s": 415.9360342952864,
+      "peak_speed_um_per_s": 738.831758991171,
+      "continuity_residual_per_s": 0.013422089861051707
+    },
+    {
+      "factor": 0.10442809975606375,
+      "permeability_m2": 1.265425315119949e-13,
+      "portal_to_central_mmhg": 27.09405777013219,
+      "portal_to_central_pa": 3612.233970029564,
+      "sinusoidal_bed_pa": 2430.788461206264,
+      "mean_speed_sinusoid_um_per_s": 415.9291051585465,
+      "peak_speed_um_per_s": 738.2361362409753,
+      "continuity_residual_per_s": 0.015709081315893988
+    },
+    {
+      "factor": 0.08,
+      "permeability_m2": 9.694136486833625e-14,
+      "portal_to_central_mmhg": 35.24550208544681,
+      "portal_to_central_pa": 4699.000829035939,
+      "sinusoidal_bed_pa": 3161.551930542418,
+      "mean_speed_sinusoid_um_per_s": 415.9230025947749,
+      "peak_speed_um_per_s": 738.0406529716382,
+      "continuity_residual_per_s": 0.018248780803458313
+    }
+  ],
+  "thresholds_m2": {
+    "csph_10mmhg": 3.511633907543824e-13,
+    "variceal_12mmhg": 2.9091061731428216e-13
+  },
+  "csph_mmhg": 10.0,
+  "variceal_mmhg": 12.0
+}

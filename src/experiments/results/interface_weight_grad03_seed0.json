@@ -1,0 +1,17 @@
+{
+  "arms": [
+    {
+      "arm": "lambda10",
+      "point": "grad03",
+      "seed": 0,
+      "epochs": 50000,
+      "K_ratio_to_gt": 1.2003416482903608,
+      "K_m2": 1.4545344711697002e-12,
+      "hvpg_mmhg": 1.8987065702898074,
+      "hvpg_reference_mmhg": 2.02082008252781,
+      "hvpg_abs_err_mmhg": 0.1221135122380026,
+      "hvpg_rel_err": 0.06042770125544915,
+      "wall_time_s": 4462.295249462128
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+# Conda installers
+Miniforge*.sh
+Miniconda*.sh
+Anaconda*.sh
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+
+# Model checkpoints
+*.pt
+checkpoints/
+*/results/checkpoints/
+
+# Run logs
+*.log
+
+data/*_smoke/
+data/dataset_smoke/
+data/validation_smoke/
+data/studies_smoke/
+figures_smoke/
+data/meshes/*_smoke.msh
+data/meshes/*_smoke.vtk
+
+# Generated CFD artifacts
+data/results/
+
+# Superseded meshes
+data/meshes/legacy/
+
+# Exploratory baselines
+src/baselines/simplest_digital_twin.py
+src/baselines/toy_PINN.py
+
+drafting/

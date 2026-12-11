@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "mesh_file": "hepatic_lobule_multisurface.msh",
+    "mesh_sha256": "bfceb7bb88c753aa1a03d4de6499922aac10202eb80bf9812ce129983d4e7de9",
+    "geometry_sha256": "506c63e19a5919265c6751f3490072bfa9b7e97017e13721fa6d9b694cc7e0bc",
+    "dataset_version": "1.0.0",
+    "git_commit": "7cfdafd-dirty"
+  },
+  "permeabilities_m2": {
+    "healthy": 1.2117670608542031e-12,
+    "CSPH crossing": 3.511633907543824e-13,
+    "lowest swept": 9.694136486833625e-14
+  },
+  "levels": [
+    {
+      "lc_wall_um": 0.27,
+      "n_nodes": 68086,
+      "gradient_mmhg": [
+        3.0089921332356715,
+        9.948967293412586,
+        35.24550208544681
+      ]
+    },
+    {
+      "lc_wall_um": 0.13,
+      "n_nodes": 231658,
+      "gradient_mmhg": [
+        3.0089034064699973,
+        9.948429200185402,
+        35.24278437091869
+      ]
+    },
+    {
+      "lc_wall_um": 0.065,
+      "n_nodes": 831856,
+      "gradient_mmhg": [
+        3.008899601268736,
+        9.948339653969638,
+        35.24193154597365
+      ]
+    }
+  ],
+  "max_relative_change": 0.00010130482648546628,
+  "converged": true
+}

@@ -1,0 +1,88 @@
+{
+  "runs": [
+    {
+      "point": "grad10",
+      "seed": 0,
+      "n_inlet": 5,
+      "n_outlet": 10,
+      "n_total": 20,
+      "epochs": 50000,
+      "K_ratio_to_gt": 0.6122437345109564,
+      "K_rel_err": 0.38775626548904363,
+      "hvpg_mmhg": 5.540008203072101,
+      "hvpg_reference_mmhg": 6.708755648460828,
+      "hvpg_rel_err": 0.17421225434807275,
+      "wall_time_s": 3915.6704335212708
+    },
+    {
+      "point": "grad10",
+      "seed": 0,
+      "n_inlet": 10,
+      "n_outlet": 25,
+      "n_total": 45,
+      "epochs": 50000,
+      "K_ratio_to_gt": 1.2201450527594546,
+      "K_rel_err": 0.22014505275945462,
+      "hvpg_mmhg": 6.409547168038519,
+      "hvpg_reference_mmhg": 6.708755648460828,
+      "hvpg_rel_err": 0.04459969867749704,
+      "wall_time_s": 3956.6025352478027
+    },
+    {
+      "point": "grad10",
+      "seed": 0,
+      "n_inlet": 40,
+      "n_outlet": 100,
+      "n_total": 180,
+      "epochs": 50000,
+      "K_ratio_to_gt": 1.252468648272009,
+      "K_rel_err": 0.2524686482720091,
+      "hvpg_mmhg": 6.275996110206858,
+      "hvpg_reference_mmhg": 6.708755648460828,
+      "hvpg_rel_err": 0.06450667768071967,
+      "wall_time_s": 3944.031295776367
+    },
+    {
+      "point": "grad10",
+      "seed": 1,
+      "n_inlet": 5,
+      "n_outlet": 10,
+      "n_total": 20,
+      "epochs": 50000,
+      "K_ratio_to_gt": 0.6141018701478516,
+      "K_rel_err": 0.38589812985214844,
+      "hvpg_mmhg": 5.531127380496073,
+      "hvpg_reference_mmhg": 6.708755648460828,
+      "hvpg_rel_err": 0.17553602034006632,
+      "wall_time_s": 2573.4249789714813
+    },
+    {
+      "point": "grad10",
+      "seed": 1,
+      "n_inlet": 10,
+      "n_outlet": 25,
+      "n_total": 45,
+      "epochs": 50000,
+      "K_ratio_to_gt": 1.2215122797540172,
+      "K_rel_err": 0.22151227975401722,
+      "hvpg_mmhg": 6.603062130508907,
+      "hvpg_reference_mmhg": 6.708755648460828,
+      "hvpg_rel_err": 0.0157545636613207,
+      "wall_time_s": 1966.8621842861176
+    },
+    {
+      "point": "grad10",
+      "seed": 1,
+      "n_inlet": 40,
+      "n_outlet": 100,
+      "n_total": 180,
+      "epochs": 50000,
+      "K_ratio_to_gt": 1.0869034664611723,
+      "K_rel_err": 0.08690346646117231,
+      "hvpg_mmhg": 6.5717260365016825,
+      "hvpg_reference_mmhg": 6.708755648460828,
+      "hvpg_rel_err": 0.02042548859125373,
+      "wall_time_s": 2159.5159723758698
+    }
+  ]
+}

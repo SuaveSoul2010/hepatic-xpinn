@@ -1,0 +1,8 @@
+# Pip-installable helpers only. FEniCSx and PETSc need to come from conda-forge,
+# so set up environment.yml first:
+#   conda env create -f environment.yml && conda activate fenicsx-env
+
+numpy>=1.24
+matplotlib>=3.7
+meshio>=5.3
+scipy>=1.10

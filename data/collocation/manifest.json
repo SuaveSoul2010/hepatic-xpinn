@@ -1,0 +1,116 @@
+{
+  "geometry": "top_down_lobule",
+  "coordinate_unit": "um",
+  "steady": true,
+  "columns": [
+    "x",
+    "y"
+  ],
+  "sampled_from": "mesh cell and facet tags",
+  "seed": 0,
+  "provenance": {
+    "mesh_file": "hepatic_lobule_multisurface.msh",
+    "mesh_sha256": "bfceb7bb88c753aa1a03d4de6499922aac10202eb80bf9812ce129983d4e7de9",
+    "geometry_sha256": "506c63e19a5919265c6751f3490072bfa9b7e97017e13721fa6d9b694cc7e0bc",
+    "dataset_version": "1.0.0",
+    "git_commit": "60ca140-dirty"
+  },
+  "domains": {
+    "portal": {
+      "file": "collocation_portal.npy",
+      "tag_file": "collocation_portal_tags.npy",
+      "n_points": 2000,
+      "tags": [
+        1,
+        5
+      ],
+      "n_elements": 6925
+    },
+    "artery": {
+      "file": "collocation_artery.npy",
+      "tag_file": "collocation_artery_tags.npy",
+      "n_points": 2000,
+      "tags": [
+        2,
+        6
+      ],
+      "n_elements": 6917
+    },
+    "sinusoid": {
+      "file": "collocation_sinusoid.npy",
+      "tag_file": "collocation_sinusoid_tags.npy",
+      "n_points": 6000,
+      "tags": [
+        3
+      ],
+      "n_elements": 114288
+    },
+    "central": {
+      "file": "collocation_central.npy",
+      "tag_file": "collocation_central_tags.npy",
+      "n_points": 2000,
+      "tags": [
+        4
+      ],
+      "n_elements": 5480
+    }
+  },
+  "interfaces": {
+    "portal_sinusoid": {
+      "file": "interfaces_portal_sinusoid.npy",
+      "tag_file": "interfaces_portal_sinusoid_tags.npy",
+      "n_points": 500,
+      "tags": [
+        14
+      ],
+      "n_elements": 48
+    },
+    "artery_sinusoid": {
+      "file": "interfaces_artery_sinusoid.npy",
+      "tag_file": "interfaces_artery_sinusoid_tags.npy",
+      "n_points": 500,
+      "tags": [
+        15
+      ],
+      "n_elements": 48
+    },
+    "sinusoid_central": {
+      "file": "interfaces_sinusoid_central.npy",
+      "tag_file": "interfaces_sinusoid_central_tags.npy",
+      "n_points": 500,
+      "tags": [
+        16
+      ],
+      "n_elements": 76
+    },
+    "portal_trunk": {
+      "file": "interfaces_portal_trunk.npy",
+      "tag_file": "interfaces_portal_trunk_tags.npy",
+      "n_points": 300,
+      "tags": [
+        17
+      ],
+      "n_elements": 100
+    },
+    "artery_trunk": {
+      "file": "interfaces_artery_trunk.npy",
+      "tag_file": "interfaces_artery_trunk_tags.npy",
+      "n_points": 300,
+      "tags": [
+        18
+      ],
+      "n_elements": 100
+    }
+  },
+  "boundaries": {
+    "wall": {
+      "file": "boundaries_wall.npy",
+      "tag_file": "boundaries_wall_tags.npy",
+      "n_points": 1200,
+      "tags": [
+        13
+      ],
+      "n_elements": 2560
+    }
+  }
+}

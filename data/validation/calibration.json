@@ -1,0 +1,69 @@
+{
+  "permeability_m2": 1.2117670608542031e-12,
+  "q_total_m2_per_s": 1.5e-08,
+  "portal_flow_fraction": 0.75,
+  "n_nodes": 68086,
+  "n_velocity_dofs": 539562,
+  "velocity_degree": 2,
+  "portal_to_central_pa": 401.1648491872462,
+  "portal_to_central_mmhg": 3.0089921332356715,
+  "artery_to_central_pa": 375.8714353305417,
+  "sinusoidal_bed_pa": 270.60167981708844,
+  "mean_speed_sinusoid_um_per_s": 416.0207173292168,
+  "rms_speed_sinusoid_um_per_s": 453.4537820522406,
+  "rms_speed_portal_branch_um_per_s": 482.70909880931396,
+  "rms_speed_artery_branch_um_per_s": 160.65753462845856,
+  "rms_speed_central_um_per_s": 200.49732839119798,
+  "peak_speed_um_per_s": 781.0770877709077,
+  "continuity_residual_per_s": 0.003377064012002823,
+  "source_terms_per_s": {
+    "5": 22.933137568186112,
+    "6": 7.644379189394665,
+    "4": -3.425294568781641
+  },
+  "prescribed_flow": {
+    "portal": 1.1249999999999998e-08,
+    "artery": 3.7500000000000005e-09,
+    "central": -1.5e-08
+  },
+  "recovered_flow": {
+    "portal": 1.1249998637958368e-08,
+    "artery": 3.749999547279795e-09,
+    "central": -1.4999999932165216e-08
+  },
+  "areas_m2": {
+    "1": 1.2546034447021206e-09,
+    "2": 1.2546034447021198e-09,
+    "3": 9.500126492848845e-09,
+    "4": 4.379185409836275e-09,
+    "5": 4.905565131047096e-10,
+    "6": 4.90556513104755e-10
+  },
+  "calibration_history": [
+    {
+      "iteration": 0,
+      "permeability_m2": 1e-13,
+      "portal_to_central_pa": 4556.995678780256,
+      "portal_to_central_mmhg": 34.18037292255033
+    },
+    {
+      "iteration": 1,
+      "permeability_m2": 1.139248919695064e-12,
+      "portal_to_central_pa": 425.4617370814974,
+      "portal_to_central_mmhg": 3.1912342830252878
+    },
+    {
+      "iteration": 2,
+      "permeability_m2": 1.2117670608542031e-12,
+      "portal_to_central_pa": 401.1648491872462,
+      "portal_to_central_mmhg": 3.0089921332356715
+    }
+  ],
+  "provenance": {
+    "mesh_file": "hepatic_lobule_multisurface.msh",
+    "mesh_sha256": "bfceb7bb88c753aa1a03d4de6499922aac10202eb80bf9812ce129983d4e7de9",
+    "geometry_sha256": "506c63e19a5919265c6751f3490072bfa9b7e97017e13721fa6d9b694cc7e0bc",
+    "dataset_version": "1.0.0",
+    "git_commit": "3963db6-dirty"
+  }
+}
